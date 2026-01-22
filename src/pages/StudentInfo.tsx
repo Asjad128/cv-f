@@ -333,7 +333,7 @@ const StudentInfo = () => {
                       <SelectValue placeholder="Select class" />
                     </SelectTrigger>
                     <SelectContent>
-                      {["6", "7", "8", "9", "10", "11", "12"].map((c) => (
+                      {["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"].map((c) => (
                         <SelectItem key={c} value={c}>Class {c}</SelectItem>
                       ))}
                     </SelectContent>
