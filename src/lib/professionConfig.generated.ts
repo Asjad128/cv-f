@@ -761,7 +761,7 @@ export const PROFESSION_CONFIGS =
     "keywords": [
       "teacher"
     ],
-    "image": "/profession-images/Teacher.png",
+    "image": "/profession-images/teacher.png",
     "emoji": "📚",
     "color": "from-indigo-500 to-blue-400"
   },
