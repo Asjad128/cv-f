@@ -34,7 +34,7 @@ const getProfessionImage = (aim: string): string => {
     }
   }
 
-  return "/profession-images/default.png";
+  return "/profession-images/default.jpeg";
 };
 
 
