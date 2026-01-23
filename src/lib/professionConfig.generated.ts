@@ -424,7 +424,11 @@ export const PROFESSION_CONFIGS =
   },
   {
     "keywords": [
-      "hazraat"
+      "hazraat",
+      "Haafiz",
+      "Aalim",
+      "Imam"
+      
     ],
     "image": "/profession-images/Hazraat.jpeg",
     "emoji": "⭐",
