@@ -304,8 +304,8 @@ const PersonalityResults = () => {
               {/* Summary Sentence */}
               <div className="flex flex-col items-center gap-4">
                 <h1 className="text-2xl lg:text-3xl font-display font-bold text-center">
-                  I am <span className="neon-text">{userData.name}</span>, I am{" "}
-                  <span className="neon-text">{userData.age}</span> years old, and I want to become a{" "}
+                  I am <span className="neon-text">{userData.name}</span>
+                  <span className="neon-text"></span>, and I want to become a{" "}
                   <span className="neon-text-green">{userData.aim}</span>
                 </h1>
               </div>
